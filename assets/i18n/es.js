@@ -47,6 +47,8 @@ window.VENATOR_ES = {
   "hero.p": "Un dron de seguridad autónomo con IA a bordo. Encuentra a las personas que se le indican e ignora todo lo demás. Funciona con su propia radio de largo alcance, así que opera donde no hay redes.",
   // EN: See how it works
   "hero.cta": "Ver cómo funciona",
+  // EN: Tech Symposium winner
+  "hero.award": "Ganador del Tech Symposium",
   // EN: The Venator aircraft: a Holybro X500 V2 quadcopter with four carbon arms carrying 2216 motors and ten inch propellers, an OAK-D Pro camera on the nose bracket, the GPS mast at the tail and twin landing skids
   "hero.cine_alt": "La aeronave Venator: un cuadricóptero Holybro X500 V2 con cuatro brazos de carbono que llevan motores 2216 y hélices de diez pulgadas, una cámara OAK-D Pro en el soporte de la nariz, el mástil del GPS en la cola y dos patines de aterrizaje",
 
@@ -247,8 +249,8 @@ window.VENATOR_ES = {
   // ---- timeline.html ---------------------------------------------------
   // EN: Timeline: the team behind Venator
   "tl.title": "Cronología: el equipo detrás de Venator",
-  // EN: Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA.
-  "tl.desc": "Quién construyó Venator y qué hizo cada uno, en orden: las placas de circuito, la placa de energía, las matemáticas del gimbal, el enlace de telemetría, la radio y la IA a bordo. Equipo 6 de UTSA.",
+  // EN: Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA, Tech Symposium winners.
+  "tl.desc": "Quién construyó Venator y qué hizo cada uno, en orden: las placas de circuito, la placa de energía, las matemáticas del gimbal, el enlace de telemetría, la radio y la IA a bordo. Equipo 6 de UTSA, ganadores del Tech Symposium.",
   // EN: Team 6
   "tl.team6": "Equipo 6",
   // EN: Five engineers.
@@ -259,6 +261,12 @@ window.VENATOR_ES = {
   "tl.p": "Venator lo construye el Equipo 6 de UTSA. Aquí está lo que construyó cada uno de nosotros, en el orden en que pasó, y quiénes somos.",
   // EN: Meet the team
   "tl.cta": "Conoce al equipo",
+  // EN: Award
+  "tl.award.lab": "Premio",
+  // EN: Tech Symposium winners
+  "tl.award.h2": "Ganadores del Tech Symposium",
+  // EN: Team 6 won the Tech Symposium with Venator, competing against teams from every engineering department, and took home a cash prize.
+  "tl.award.cap": "El Equipo 6 ganó el Tech Symposium con Venator, compitiendo contra equipos de todos los departamentos de ingeniería, y se llevó un premio en efectivo.",
   // EN: Built part by part
   "tl.h2": "Construido pieza por pieza",
   // EN: One track per teammate, each in the order the work happened. Dates come from our Demo B review on October 23, 2026, and from the project's commit history.

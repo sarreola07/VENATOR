@@ -17,6 +17,12 @@
 </p>
 
 <p align="center">
+  <strong>Tech Symposium winner</strong> — Team 6 won with Venator, competing against<br>
+  teams from every engineering department, and took home a cash prize.
+  <a href="https://sarreola07.github.io/VENATOR/timeline.html#award">Meet the team</a>.
+</p>
+
+<p align="center">
   <a href="docs/MISSION.md"><strong>Mission</strong></a> ·
   <a href="docs/ROADMAP.md">Status</a> ·
   <a href="https://sarreola07.github.io/VENATOR/">Product page</a>

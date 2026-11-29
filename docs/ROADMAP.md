@@ -18,7 +18,7 @@ hovers in place, and the only rangefinder discussed anywhere in this repo is a
 What exists are the two ends. `drone/camera_publisher.py` already runs a
 `MobileNetSpatialDetectionNetwork` on the OAK-D's stereo depth, so forward
 distance is a matter of reading the depth map rather than the detections. PX4
-1.13 already accepts `OBSTACLE_DISTANCE` from a companion computer and brakes
+already accepts `OBSTACLE_DISTANCE` from a companion computer and brakes
 against it with `CP_DIST`. The link between those two ends is the work.
 
 Mission 2 as designed — the goal this is all pointed at — is on the
