@@ -17,6 +17,13 @@
 </p>
 
 <p align="center">
+  <strong>3rd place out of 200+ projects</strong> — Team 6 placed third with Venator at the Tech<br>
+  Symposium of UT San Antonio's Klesse College of Engineering and Integrated Design,<br>
+  competing against teams from every engineering department, and took home a $1,000 cash prize.
+  <a href="https://sarreola07.github.io/VENATOR/timeline.html#award">Meet the team</a>.
+</p>
+
+<p align="center">
   <a href="docs/MISSION.md"><strong>Mission</strong></a> ·
   <a href="docs/ROADMAP.md">Status</a> ·
   <a href="https://sarreola07.github.io/VENATOR/">Product page</a>
