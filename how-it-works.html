@@ -582,6 +582,26 @@
     .behind figcaption{left:6px; bottom:6px; max-width:calc(100% - 12px); font-size:9.5px; letter-spacing:.08em}
   }
   @media (max-width:560px){ .behind{grid-template-columns:minmax(0,1fr)} }
+
+  /* ---- award --------------------------------------------------------------
+     The plaque photo large with the flight video beside it, then the other
+     four photos from the day: four across on a desktop, two by two below
+     that, which also keeps a phone on the small copies. A phone stacks the
+     plaque and the video. The video is cut to 2:3, which is the height of the
+     4:3 photo beside it at half its width, so the two columns end level. Its
+     caption sits at the top, clear of the video's controls, and the row's
+     captions take the small chip at every width, the photos being small. */
+  .behind.award-top{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+  .behind.award-row{grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:10px}
+  .award-top video{display:block; width:100%; height:100%; object-fit:cover; background:#0A0A0A}
+  .award-vid figcaption{top:10px; bottom:auto}
+  .award-row figcaption{left:6px; bottom:6px; max-width:calc(100% - 12px); font-size:9.5px; letter-spacing:.08em}
+  @media (max-width:900px){ .behind.award-row{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (max-width:560px){
+    .behind.award-top{grid-template-columns:minmax(0,1fr)}
+    .award-top video{height:auto}
+    .award-row figcaption{left:4px; bottom:4px; max-width:calc(100% - 8px); padding:3px 6px; font-size:9px; letter-spacing:.04em}
+  }
 </style>
 <!-- Rules that only apply with scripting off. -->
 <noscript><style>

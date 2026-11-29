@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="tl.title">Timeline: the team behind Venator</title>
-<meta name="description" data-i18n-attr="content:tl.desc" content="Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA, Tech Symposium winners.">
+<meta name="description" data-i18n-attr="content:tl.desc" content="Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA, third place at the Tech Symposium.">
 <link rel="canonical" href="https://sarreola07.github.io/VENATOR/timeline.html">
 <!-- Shared links used to render as a bare URL with no preview. Twitter reads the
      og: tags for everything except the card type, so only that one is doubled.
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Venator">
 <meta property="og:title" data-i18n-attr="content:tl.title" content="Timeline: the team behind Venator">
-<meta property="og:description" data-i18n-attr="content:tl.desc" content="Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA, Tech Symposium winners.">
+<meta property="og:description" data-i18n-attr="content:tl.desc" content="Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA, third place at the Tech Symposium.">
 <meta property="og:url" content="https://sarreola07.github.io/VENATOR/timeline.html">
 <meta property="og:image" content="https://sarreola07.github.io/VENATOR/assets/social-card.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -582,6 +582,26 @@
     .behind figcaption{left:6px; bottom:6px; max-width:calc(100% - 12px); font-size:9.5px; letter-spacing:.08em}
   }
   @media (max-width:560px){ .behind{grid-template-columns:minmax(0,1fr)} }
+
+  /* ---- award --------------------------------------------------------------
+     The plaque photo large with the flight video beside it, then the other
+     four photos from the day: four across on a desktop, two by two below
+     that, which also keeps a phone on the small copies. A phone stacks the
+     plaque and the video. The video is cut to 2:3, which is the height of the
+     4:3 photo beside it at half its width, so the two columns end level. Its
+     caption sits at the top, clear of the video's controls, and the row's
+     captions take the small chip at every width, the photos being small. */
+  .behind.award-top{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+  .behind.award-row{grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:10px}
+  .award-top video{display:block; width:100%; height:100%; object-fit:cover; background:#0A0A0A}
+  .award-vid figcaption{top:10px; bottom:auto}
+  .award-row figcaption{left:6px; bottom:6px; max-width:calc(100% - 12px); font-size:9.5px; letter-spacing:.08em}
+  @media (max-width:900px){ .behind.award-row{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (max-width:560px){
+    .behind.award-top{grid-template-columns:minmax(0,1fr)}
+    .award-top video{height:auto}
+    .award-row figcaption{left:4px; bottom:4px; max-width:calc(100% - 8px); padding:3px 6px; font-size:9px; letter-spacing:.04em}
+  }
 </style>
 <!-- Rules that only apply with scripting off. -->
 <noscript><style>
@@ -614,7 +634,7 @@
       <p data-i18n="tl.p">Venator is built by Team 6 at UTSA. Here is what each of us built, in the order it happened, and who we are.</p>
       <p class="act">
         <a class="key" href="#team" data-i18n="tl.cta">Meet the team</a>
-        <a href="#award" data-i18n="hero.award">Tech Symposium winner</a>
+        <a href="#award" data-i18n="hero.award">3rd place, Tech Symposium</a>
       </p>
     </div>
   </div>
@@ -624,13 +644,62 @@
 
 <div class="wrap">
 
-  <!-- The Tech Symposium win, first on the page because it is the result the
-       rest of the page explains. Words only until the team's photos from the
-       day are in; they go here in a .behind grid, the same as the bench photos. -->
+  <!-- Third place at the Tech Symposium, first on the page because it is the
+       result the rest of the page explains. The plaque photo large with the
+       flight demo beside it, then four more photos from the day. The plaque
+       photo is in view on load, so it is not lazy; the video fetches nothing
+       but its poster until it is played. -->
   <section id="award">
     <p class="lab" data-i18n="tl.award.lab">Award</p>
-    <h2 data-i18n="tl.award.h2">Tech Symposium winners</h2>
-    <p class="cap" data-i18n="tl.award.cap">Team 6 won the Tech Symposium with Venator, competing against teams from every engineering department, and took home a cash prize.</p>
+    <h2 data-i18n="tl.award.h2">Third place at the Tech Symposium</h2>
+    <p class="cap" data-i18n="tl.award.cap">Team 6 placed third with Venator at the Tech Symposium of the Klesse College of Engineering and Integrated Design at UT San Antonio, competing against teams from every engineering department, and took home a cash prize. The project was sponsored by Southwest Research Institute.</p>
+    <div class="behind award-top">
+      <figure>
+        <a href="assets/timeline/symposium-plaque-lg.webp"><img src="assets/timeline/symposium-plaque.webp"
+          srcset="assets/timeline/symposium-plaque.webp 800w, assets/timeline/symposium-plaque-lg.webp 1200w"
+          sizes="(max-width: 560px) 100vw, 780px" width="800" height="600"
+          data-i18n-attr="alt:tl.award.alt1" alt="The team in front of the UT San Antonio Klesse College of Engineering and Integrated Design backdrop, with one more person at the left. A teammate in the middle holds the Tech Symposium 3rd Place plaque and another holds the drone, fitted with prop guards"></a>
+        <figcaption data-i18n="tl.award.c1">Third place, plaque in hand</figcaption>
+      </figure>
+      <figure class="award-vid">
+        <video controls preload="none" playsinline width="480" height="720"
+          poster="assets/timeline/symposium-flight-poster.webp"
+          data-i18n-attr="aria-label:tl.award.vid" aria-label="Video, 23 seconds, no sound: the drone takes off inside the netted flight cage and holds a hover, then the view turns to a teammate flying it with the handheld remote">
+          <source src="assets/timeline/symposium-flight.mp4" type="video/mp4">
+        </video>
+        <figcaption data-i18n="tl.award.cv">The flight demo</figcaption>
+      </figure>
+    </div>
+    <div class="behind award-row">
+      <figure>
+        <a href="assets/timeline/symposium-booth-lg.webp"><img src="assets/timeline/symposium-booth.webp"
+          srcset="assets/timeline/symposium-booth.webp 640w, assets/timeline/symposium-booth-lg.webp 1200w"
+          sizes="(max-width: 900px) 50vw, 290px" width="640" height="480" loading="lazy"
+          data-i18n-attr="alt:tl.award.alt2" alt="The five teammates outdoors at their booth: the Project V.E.N.A.T.O.R poster on its stand, and a table with the drone, a monitor and two QR-code signs, one for the product website and one for the live AI feed"></a>
+        <figcaption data-i18n="tl.award.c2">Our booth</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/timeline/symposium-poster-lg.webp"><img src="assets/timeline/symposium-poster.webp"
+          srcset="assets/timeline/symposium-poster.webp 640w, assets/timeline/symposium-poster-lg.webp 1200w"
+          sizes="(max-width: 900px) 50vw, 290px" width="640" height="480" loading="lazy"
+          data-i18n-attr="alt:tl.award.alt3" alt="The five teammates in front of the poster, the one in the middle holding the drone with its prop guards and another holding the handheld remote"></a>
+        <figcaption data-i18n="tl.award.c3">At the poster</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/timeline/symposium-cage-lg.webp"><img src="assets/timeline/symposium-cage.webp"
+          srcset="assets/timeline/symposium-cage.webp 640w, assets/timeline/symposium-cage-lg.webp 1200w"
+          sizes="(max-width: 900px) 50vw, 290px" width="640" height="480" loading="lazy"
+          data-i18n-attr="alt:tl.award.alt4" alt="Seen through the net of the flight cage: a teammate holds the drone up inside it while other teammates talk with visitors behind the caution tape"></a>
+        <figcaption data-i18n="tl.award.c4">At the flight cage</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/timeline/symposium-backdrop-lg.webp"><img src="assets/timeline/symposium-backdrop.webp"
+          srcset="assets/timeline/symposium-backdrop.webp 640w, assets/timeline/symposium-backdrop-lg.webp 1200w"
+          sizes="(max-width: 900px) 50vw, 290px" width="640" height="480" loading="lazy"
+          data-i18n-attr="alt:tl.award.alt5" alt="Three teammates in front of the UT San Antonio backdrop, the one in the middle holding the drone"></a>
+        <figcaption data-i18n="tl.award.c5">Three of us</figcaption>
+      </figure>
+    </div>
   </section>
 
   <!-- One track per teammate, each in the order the work happened. The steps

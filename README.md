@@ -17,8 +17,9 @@
 </p>
 
 <p align="center">
-  <strong>Tech Symposium winner</strong> — Team 6 won with Venator, competing against<br>
-  teams from every engineering department, and took home a cash prize.
+  <strong>3rd place, Tech Symposium</strong> — Team 6 placed third with Venator at the Tech<br>
+  Symposium of UT San Antonio's Klesse College of Engineering and Integrated Design,<br>
+  competing against teams from every engineering department, and took home a cash prize.
   <a href="https://sarreola07.github.io/VENATOR/timeline.html#award">Meet the team</a>.
 </p>
 

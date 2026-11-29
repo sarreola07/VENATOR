@@ -47,8 +47,8 @@ window.VENATOR_ES = {
   "hero.p": "Un dron de seguridad autónomo con IA a bordo. Encuentra a las personas que se le indican e ignora todo lo demás. Funciona con su propia radio de largo alcance, así que opera donde no hay redes.",
   // EN: See how it works
   "hero.cta": "Ver cómo funciona",
-  // EN: Tech Symposium winner
-  "hero.award": "Ganador del Tech Symposium",
+  // EN: 3rd place, Tech Symposium
+  "hero.award": "3.er lugar, Tech Symposium",
   // EN: The Venator aircraft: a Holybro X500 V2 quadcopter with four carbon arms carrying 2216 motors and ten inch propellers, an OAK-D Pro camera on the nose bracket, the GPS mast at the tail and twin landing skids
   "hero.cine_alt": "La aeronave Venator: un cuadricóptero Holybro X500 V2 con cuatro brazos de carbono que llevan motores 2216 y hélices de diez pulgadas, una cámara OAK-D Pro en el soporte de la nariz, el mástil del GPS en la cola y dos patines de aterrizaje",
 
@@ -249,8 +249,8 @@ window.VENATOR_ES = {
   // ---- timeline.html ---------------------------------------------------
   // EN: Timeline: the team behind Venator
   "tl.title": "Cronología: el equipo detrás de Venator",
-  // EN: Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA, Tech Symposium winners.
-  "tl.desc": "Quién construyó Venator y qué hizo cada uno, en orden: las placas de circuito, la placa de energía, las matemáticas del gimbal, el enlace de telemetría, la radio y la IA a bordo. Equipo 6 de UTSA, ganadores del Tech Symposium.",
+  // EN: Who built Venator and what each of us did, in order: the circuit boards, the power board, the gimbal math, the telemetry link, the radio and the onboard AI. Team 6 at UTSA, third place at the Tech Symposium.
+  "tl.desc": "Quién construyó Venator y qué hizo cada uno, en orden: las placas de circuito, la placa de energía, las matemáticas del gimbal, el enlace de telemetría, la radio y la IA a bordo. Equipo 6 de UTSA, tercer lugar en el Tech Symposium.",
   // EN: Team 6
   "tl.team6": "Equipo 6",
   // EN: Five engineers.
@@ -263,10 +263,34 @@ window.VENATOR_ES = {
   "tl.cta": "Conoce al equipo",
   // EN: Award
   "tl.award.lab": "Premio",
-  // EN: Tech Symposium winners
-  "tl.award.h2": "Ganadores del Tech Symposium",
-  // EN: Team 6 won the Tech Symposium with Venator, competing against teams from every engineering department, and took home a cash prize.
-  "tl.award.cap": "El Equipo 6 ganó el Tech Symposium con Venator, compitiendo contra equipos de todos los departamentos de ingeniería, y se llevó un premio en efectivo.",
+  // EN: Third place at the Tech Symposium
+  "tl.award.h2": "Tercer lugar en el Tech Symposium",
+  // EN: Team 6 placed third with Venator at the Tech Symposium of the Klesse College of Engineering and Integrated Design at UT San Antonio, competing against teams from every engineering department, and took home a cash prize. The project was sponsored by Southwest Research Institute.
+  "tl.award.cap": "El Equipo 6 obtuvo el tercer lugar con Venator en el Tech Symposium de la Klesse College of Engineering and Integrated Design de UT San Antonio, compitiendo contra equipos de todos los departamentos de ingeniería, y se llevó un premio en efectivo. El proyecto fue patrocinado por Southwest Research Institute.",
+  // EN: The team in front of the UT San Antonio Klesse College of Engineering and Integrated Design backdrop, with one more person at the left. A teammate in the middle holds the Tech Symposium 3rd Place plaque and another holds the drone, fitted with prop guards
+  "tl.award.alt1": "El equipo frente al fondo de la Klesse College of Engineering and Integrated Design de UT San Antonio, con una persona más a la izquierda. Un integrante en el centro sostiene la placa de 3.er lugar del Tech Symposium y otro sostiene el dron, con protectores de hélice",
+  // EN: Third place, plaque in hand
+  "tl.award.c1": "Tercer lugar, con la placa",
+  // EN: Video, 23 seconds, no sound: the drone takes off inside the netted flight cage and holds a hover, then the view turns to a teammate flying it with the handheld remote
+  "tl.award.vid": "Video, 23 segundos, sin sonido: el dron despega dentro de la jaula de vuelo con red y se mantiene en vuelo estacionario; luego la vista pasa a un integrante que lo pilotea con el control remoto",
+  // EN: The flight demo
+  "tl.award.cv": "La demostración de vuelo",
+  // EN: The five teammates outdoors at their booth: the Project V.E.N.A.T.O.R poster on its stand, and a table with the drone, a monitor and two QR-code signs, one for the product website and one for the live AI feed
+  "tl.award.alt2": "Los cinco integrantes al aire libre en su stand: el póster Project V.E.N.A.T.O.R en su soporte y una mesa con el dron, un monitor y dos letreros con código QR, uno para el sitio web del producto y otro para la transmisión en vivo de la IA",
+  // EN: Our booth
+  "tl.award.c2": "Nuestro stand",
+  // EN: The five teammates in front of the poster, the one in the middle holding the drone with its prop guards and another holding the handheld remote
+  "tl.award.alt3": "Los cinco integrantes frente al póster; el del centro sostiene el dron con sus protectores de hélice y otro sostiene el control remoto",
+  // EN: At the poster
+  "tl.award.c3": "Frente al póster",
+  // EN: Seen through the net of the flight cage: a teammate holds the drone up inside it while other teammates talk with visitors behind the caution tape
+  "tl.award.alt4": "Visto a través de la red de la jaula de vuelo: un integrante sostiene el dron en alto dentro de ella mientras otros integrantes conversan con visitantes detrás de la cinta de precaución",
+  // EN: At the flight cage
+  "tl.award.c4": "En la jaula de vuelo",
+  // EN: Three teammates in front of the UT San Antonio backdrop, the one in the middle holding the drone
+  "tl.award.alt5": "Tres integrantes frente al fondo de UT San Antonio; el del centro sostiene el dron",
+  // EN: Three of us
+  "tl.award.c5": "Tres de nosotros",
   // EN: Built part by part
   "tl.h2": "Construido pieza por pieza",
   // EN: One track per teammate, each in the order the work happened. Dates come from our Demo B review on October 23, 2026, and from the project's commit history.
