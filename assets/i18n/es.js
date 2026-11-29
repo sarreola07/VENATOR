@@ -265,8 +265,8 @@ window.VENATOR_ES = {
   "tl.award.lab": "Premio",
   // EN: 3rd place out of 200+ projects
   "tl.award.h2": "3.er lugar entre más de 200 proyectos",
-  // EN: Team 6 placed third with Venator at the Tech Symposium of the Klesse College of Engineering and Integrated Design at UT San Antonio, competing against teams from every engineering department, and took home a cash prize. The project was sponsored by Southwest Research Institute.
-  "tl.award.cap": "El Equipo 6 obtuvo el tercer lugar con Venator en el Tech Symposium de la Klesse College of Engineering and Integrated Design de UT San Antonio, compitiendo contra equipos de todos los departamentos de ingeniería, y se llevó un premio en efectivo. El proyecto fue patrocinado por Southwest Research Institute.",
+  // EN: Team 6 placed third with Venator at the Tech Symposium of the Klesse College of Engineering and Integrated Design at UT San Antonio, competing against teams from every engineering department, and took home a $1,000 cash prize. The project was sponsored by Southwest Research Institute.
+  "tl.award.cap": "El Equipo 6 obtuvo el tercer lugar con Venator en el Tech Symposium de la Klesse College of Engineering and Integrated Design de UT San Antonio, compitiendo contra equipos de todos los departamentos de ingeniería, y se llevó un premio de $1,000 en efectivo. El proyecto fue patrocinado por Southwest Research Institute.",
   // EN: The team in front of the UT San Antonio Klesse College of Engineering and Integrated Design backdrop, with one more person at the left. A teammate in the middle holds the Tech Symposium 3rd Place plaque and another holds the drone, fitted with prop guards
   "tl.award.alt1": "El equipo frente al fondo de la Klesse College of Engineering and Integrated Design de UT San Antonio, con una persona más a la izquierda. Un integrante en el centro sostiene la placa de 3.er lugar del Tech Symposium y otro sostiene el dron, con protectores de hélice",
   // EN: Third place, plaque in hand
